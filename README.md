@@ -53,7 +53,7 @@ Nastro infinito in entrambe le direzioni, simbolo vuoto `_`. Ogni regola è una 
 
 ## Cronologia delle versioni
 
-- **0.9**: applicazione fornita dall'autore.
+- **0.9**: applicazione iniziale.
 - **1.0**: tutorial riscritto con mini-macchine animate.
 - **1.1**: riga di spiegazione, regola evidenziata, PASSO INDIETRO, nastro scorrevole; VERIFICA su più nastri; soluzioni degli esercizi 10 e 15 (numerazione originale) corrette: quelle originali non terminavano; esercizio sugli zeri iniziali.
 - **1.2**: regola scritta, layout a due colonne, regola mancante e duplicati, frecce, menu ridotti, due nuovi esercizi (5 e 6), salvataggio nel browser, file autonomo.
