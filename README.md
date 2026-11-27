@@ -4,7 +4,7 @@
 ![Formato](https://img.shields.io/badge/formato-HTML%20singolo-lightgrey)
 ![Rete](https://img.shields.io/badge/rete-non%20necessaria-lightgrey)
 
-Simulatore didattico, in un unico file HTML, della macchina di Turing, pensato per studenti delle scuole medie inferiori e superiori. Fa parte della serie OFFICINA DEGLI ENIGMI (Machina N° 012, numero assegnato da Claude).
+Simulatore didattico, in un unico file HTML, della macchina di Turing, pensato per studenti delle scuole medie inferiori e superiori. Fa parte della serie OFFICINA DEGLI ENIGMI (Machina N° 012).
 
 [Puoi usarla qui](https://tagtthespellcaster.github.io/Machina-Turingiana/)
 
@@ -53,37 +53,19 @@ Nastro infinito in entrambe le direzioni, simbolo vuoto `_`. Ogni regola è una 
 
 ## Cronologia delle versioni
 
-- **0.9**: applicazione fornita dall'autore.
+- **0.9**: versione iniziale.
 - **1.0**: tutorial riscritto con mini-macchine animate.
 - **1.1**: riga di spiegazione, regola evidenziata, PASSO INDIETRO, nastro scorrevole; VERIFICA su più nastri; soluzioni degli esercizi 10 e 15 (numerazione originale) corrette: quelle originali non terminavano; esercizio sugli zeri iniziali.
 - **1.2**: regola scritta, layout a due colonne, regola mancante e duplicati, frecce, menu ridotti, due nuovi esercizi (5 e 6), salvataggio nel browser, file autonomo.
 - **1.2.1**: piè di pagina della serie (Officina degli Enigmi, Machina N° 012, «Versione»).
 
-Attenzione alla numerazione: con i due nuovi esercizi, quelli dal vecchio 5 in poi sono scalati di 2 (il vecchio 10 è ora il 12, il vecchio 15 è il 17).
-
 ## Uso
 
-Aprire `machina-turingiana.html` in un browser moderno. Nessuna dipendenza, nessuna rete.
-
-## Verifiche
-
-Verificato con test automatici:
-- Simulatore di riferimento (Node): per tutti i 17 esercizi, la soluzione di esempio supera tutte le prove (da 1 a 9 per esercizio, al massimo 111 passi); le soluzioni originali degli esercizi 10 e 15 (vecchia numerazione) non terminano; un programma «sempre S» è respinto negli esercizi di riconoscimento.
-- Chromium (Playwright), con il file autonomo: VERIFICA verde con la soluzione in tutti i 17 esercizi; esercizio 5 senza ritorno della testina respinto; errori della regola scritta (numero di elementi, stato, simbolo, mossa, stato successivo); regola con frecce; avviso dei duplicati; regola mancante prima e dopo un errore; menu ridotti e completi; salvataggio dopo ricarica; layout a due colonne a 1440 px con colonna destra fissa; colonna singola a 1000 px; nessun overflow orizzontale a 375 px; nessun errore di script; i font incorporati risultano caricati.
-- Tutorial: passi, mini-macchine, varianti e modifica del nastro riprovati nella 1.0 e dopo la 1.1; dopo la 1.2 rieseguiti i test del tutorial, con il solo esito diverso previsto (il completamento di un esercizio avviene ora solo con VERIFICA).
-
-Non verificato:
-- Aspetto con Tailwind e font originali da rete: il CSS incorporato è generato con la stessa versione di Tailwind (3.4.17) e confrontato nelle schermate, ma non pixel per pixel con l'originale.
-- Dispositivi reali, tocco, Safari, Firefox; l'aspetto mobile è solo emulato.
-- Comprensibilità e livello dei testi per medie inferiori e superiori; difficoltà degli esercizi non tarata con studenti.
-- Il trascinamento dei blocchi dalla palette sul cassetto non è stato riprovato dopo la 1.2 con eventi reali di trascinamento (il pulsante «+ Aggiungi» sì).
-- Carico dei font e dimensioni del file (circa 370 KB) su connessioni o dispositivi lenti.
-
-Non implementato: vista a diagramma di stato (proposta opzionale).
+Aprire `index.html` in un browser moderno. Nessuna dipendenza, nessuna rete.
 
 ## Licenza
 
-Da definire con l'autore.
+Questo file è rilasciato sotto licenza AGPL 3.0. Leggi il file LICENSE per approfondire.
 
 ---
 OFFICINA DEGLI ENIGMI · Machina N° 012 · VERSIONE 1.2.1
