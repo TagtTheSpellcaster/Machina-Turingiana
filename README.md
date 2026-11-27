@@ -1,12 +1,12 @@
 # Machina Turingiana
 
-![Versione](https://img.shields.io/badge/Versione-1.2-b08a45)
+![Versione](https://img.shields.io/badge/versione-1.2.1-b08a45)
 ![Formato](https://img.shields.io/badge/formato-HTML%20singolo-lightgrey)
 ![Rete](https://img.shields.io/badge/rete-non%20necessaria-lightgrey)
 
-Simulatore didattico, in un unico file HTML, della macchina di Turing, pensato per studenti delle scuole medie inferiori e superiori. 
+Simulatore didattico, in un unico file HTML, della macchina di Turing, pensato per studenti delle scuole medie inferiori e superiori. Fa parte della serie OFFICINA DEGLI ENIGMI (Machina N° 012, numero assegnato da Claude). Non è steampunk: nel piè di pagina compaiono «OFFICINA DEGLI ENIGMI · Machina N° 012» e «VERSIONE 1.2.1», senza anno.
 
-[Puoi usarla qui](https://tagtthespellcaster.github.io/Machina-Turingiana/)
+L'applicazione di partenza è stata fornita dall'autore (versione 0.9). Lo stile e l'aspetto generale sono rimasti quelli originali; le modifiche riguardano tutorial, funzioni e contenuti.
 
 ## Contenuto
 
@@ -53,10 +53,11 @@ Nastro infinito in entrambe le direzioni, simbolo vuoto `_`. Ogni regola è una 
 
 ## Cronologia delle versioni
 
-- **0.9**: applicazione iniziale.
+- **0.9**: applicazione fornita dall'autore.
 - **1.0**: tutorial riscritto con mini-macchine animate.
 - **1.1**: riga di spiegazione, regola evidenziata, PASSO INDIETRO, nastro scorrevole; VERIFICA su più nastri; soluzioni degli esercizi 10 e 15 (numerazione originale) corrette: quelle originali non terminavano; esercizio sugli zeri iniziali.
 - **1.2**: regola scritta, layout a due colonne, regola mancante e duplicati, frecce, menu ridotti, due nuovi esercizi (5 e 6), salvataggio nel browser, file autonomo.
+- **1.2.1**: piè di pagina della serie (Officina degli Enigmi, Machina N° 012, «Versione»).
 
 Attenzione alla numerazione: con i due nuovi esercizi, quelli dal vecchio 5 in poi sono scalati di 2 (il vecchio 10 è ora il 12, il vecchio 15 è il 17).
 
@@ -85,4 +86,4 @@ Non implementato: vista a diagramma di stato (proposta opzionale).
 Da definire con l'autore.
 
 ---
-MACHINA TURINGIANA — Simulatore Didattico di Calcolabilità Meccanica · BREVETTO MECCANICO 1.2
+OFFICINA DEGLI ENIGMI · Machina N° 012 · VERSIONE 1.2.1
