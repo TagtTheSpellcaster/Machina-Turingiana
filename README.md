@@ -65,7 +65,7 @@ Aprire `index.html` in un browser moderno. Nessuna dipendenza, nessuna rete.
 
 ## Licenza
 
-Questo file è rilasciato sotto licenza AGPL 3.0. Leggi il file LICENSE per approfondire.
+Questo progetto è rilasciato sotto la licenza GNU Affero General Public License 3.0. Leggi il file LICENSE per riferimento.
 
 ---
 OFFICINA DEGLI ENIGMI · Machina N° 012 · VERSIONE 1.2.1
