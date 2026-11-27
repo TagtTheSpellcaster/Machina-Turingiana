@@ -4,9 +4,9 @@
 ![Formato](https://img.shields.io/badge/formato-HTML%20singolo-lightgrey)
 ![Rete](https://img.shields.io/badge/rete-non%20necessaria-lightgrey)
 
-Simulatore didattico, in un unico file HTML, della macchina di Turing, pensato per studenti delle scuole medie inferiori e superiori. Fa parte della serie OFFICINA DEGLI ENIGMI (Machina N° 012, numero assegnato da Claude). Non è steampunk: nel piè di pagina compaiono «OFFICINA DEGLI ENIGMI · Machina N° 012» e «VERSIONE 1.2.1», senza anno.
+Simulatore didattico, in un unico file HTML, della macchina di Turing, pensato per studenti delle scuole medie inferiori e superiori. Fa parte della serie OFFICINA DEGLI ENIGMI (Machina N° 012, numero assegnato da Claude).
 
-L'applicazione di partenza è stata fornita dall'autore (versione 0.9). Lo stile e l'aspetto generale sono rimasti quelli originali; le modifiche riguardano tutorial, funzioni e contenuti.
+[Puoi usarla qui](https://tagtthespellcaster.github.io/Machina-Turingiana/)
 
 ## Contenuto
 
