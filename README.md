@@ -8,6 +8,8 @@ Simulatore didattico, in un unico file HTML, della macchina di Turing, pensato p
 
 L'applicazione di partenza è stata fornita dall'autore (versione 0.9). Lo stile e l'aspetto generale sono rimasti quelli originali; le modifiche riguardano tutorial, funzioni e contenuti.
 
+[Puoi usarla qui](https://tagtthespellcaster.github.io/Machina-Turingiana/)
+
 ## Contenuto
 
 - **Tutorial**: 8 passi, ciascuno con una mini-macchina animata che cambia stato davvero (nastro, testina, stato, regola in uso). Comandi: ESEGUI, FASE (le quattro fasi di un passo: legge, scrive, muove, cambia stato), PASSO, azzera, modifica del nastro, scelta fra varianti.
